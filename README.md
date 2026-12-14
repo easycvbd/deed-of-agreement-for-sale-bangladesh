@@ -1,51 +1,34 @@
-# Deed of Agreement for Sale Bangladesh — Easy CV BD | বায়না দলিল ফরম্যাট
+# বায়না দলিল ফরম্যাট — Deed of Agreement for Sale Bangladesh
 
-**Bayna deed / deed of agreement for sale format and generator for Bangladesh land/property.** Prepare a বায়না agreement with the Easy CV BD legal generator — buyer, seller, earnest money, land schedule and deadline — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+জমি বা সম্পত্তি কেনাবেচার আগে বায়নার টাকা, মোট মূল্য ও রেজিস্ট্রির সময়সীমা লিখিতভাবে ঠিক রাখার দলিলই **বায়না দলিল (bayna deed)**। Easy CV BD-এর এই generator দিয়ে ক্রেতা, বিক্রেতা, বায়নার অর্থ ও জমির তফসিলসহ একটি গোছানো বায়না চুক্তি তৈরি করে print করা যায়।
 
-**বাংলাদেশের জমি/সম্পত্তির জন্য বায়না দলিল ফরম্যাট ও জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে ক্রেতা, বিক্রেতা, বায়নার টাকা, জমির তফসিল ও সময়সীমাসহ বায়না চুক্তি তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[বায়না দলিল তৈরি করুন](https://easycvbd.com/legal/deed_of_agreement_for_sale.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## দলিলে যা যা থাকে
 
-👉 https://easycvbd.com/legal/deed_of_agreement_for_sale.php
+- **ক্রেতা ও বিক্রেতার পরিচয়** — দুই পক্ষের নাম-ঠিকানা
+- **সম্পত্তির বিবরণ** — মৌজা, খতিয়ান ও দাগ নম্বরসহ জমির তফসিল
+- **মোট মূল্য ও বায়নার টাকা** — মোট দাম, অগ্রিম (earnest money) ও বাকি অর্থ
+- **সময়সীমা (deadline)** — কতদিনের মধ্যে রেজিস্ট্রি সম্পন্ন হবে
+- **শর্তাবলি** — সময়মতো রেজিস্ট্রি না হলে কী হবে তার বিবরণ
+- **সাক্ষী ও স্বাক্ষর** — উভয় পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ ক্রেতা, বিক্রেতা ও জমির তথ্য পূরণ করুন।
+2. মূল্য, বায়না ও তফসিল যাচাই করে download/print করুন।
+3. প্রয়োজন অনুযায়ী বায়না রেজিস্ট্রি সম্পন্ন করুন।
 
-- Bayna deed format for land/property sale in BD
-- Buyer/seller, earnest money and schedule sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**বায়না রেজিস্ট্রি করলে সুবিধা কী?**
+রেজিস্ট্রি করা বায়না আইনগতভাবে শক্তিশালী হয়; স্থানীয়ভাবে যাচাই করে নিন।
 
-- BD-তে জমি/সম্পত্তি বিক্রির বায়না দলিল ফরম্যাট
-- ক্রেতা/বিক্রেতা, বায়নার টাকা ও তফসিল সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**জমির তথ্য কোথা থেকে মেলাব?**
+মূল দলিল ও খতিয়ান দেখে দাগ-খতিয়ান হুবহু বসান।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter buyer, seller and land details. / ক্রেতা, বিক্রেতা ও জমির তথ্য দিন।
-3. Download/print; register bayna as required. / ডাউনলোড/প্রিন্ট করুন; প্রয়োজনে বায়না রেজিস্ট্রি করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-bayna deed format, deed of agreement for sale bangladesh, বায়না দলিল ফরম্যাট, জমি বায়না চুক্তি, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only; consult a lawyer.
-**Registration?** Registered bayna is stronger; verify locally.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড; আইনজীবীর পরামর্শ নিন।
-**রেজিস্ট্রি লাগবে কি?** রেজিস্ট্রি বায়না শক্তিশালী; স্থানীয়ভাবে যাচাই করুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
